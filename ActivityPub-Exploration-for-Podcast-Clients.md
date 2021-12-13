@@ -1,5 +1,4 @@
-# ActivityPub Exploration for Podcast Clients
-November-December 2021
+_November-December 2021_
 
 ## Useful Docs
 ActivityPub Spec<br>
